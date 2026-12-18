@@ -27,7 +27,7 @@ SISig-OAX/
 Clone the repository and install the dependency:
 
 ```bash
-git clone https://github.com/NYCU-ICLAB/SISig-Feature-Selection.git
+git clone https://github.com/NYCU-ICLAB-SISig/SISig-Feature-Selection.git
 cd SISig-Feature-Selection
 python -m pip install -r requirements.txt
 ```
