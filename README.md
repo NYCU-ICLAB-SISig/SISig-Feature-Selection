@@ -136,7 +136,7 @@ The method calls the fitness function **q times** when `M > 0`. It does **not** 
 
 ## Reference
 
-**Manuscript:** Li-Chen Cheng and Shinn-Ying Ho. *SISig: A Stability-Oriented Framework for Robust Immunotherapy Signature Discovery in Cancer Transcriptomics.* See **Supplementary Algorithm S1: Orthogonal Array Crossover procedure (OAX)**. Publication details and a DOI can be added when available.
+**Manuscript:** Li-Chen Cheng, Chia-Hsun Yen, Li-Hsing Yen and Shinn-Ying Ho. *SISig: a stability-oriented evolutionary framework for discovering immunotherapy response signatures.* See **Supplementary Algorithm S1: Orthogonal Array Crossover procedure (OAX)**. Publication details and a DOI can be added when available.
 
 ## License and availability
 
